@@ -1,0 +1,17 @@
+On both routers:
+- show ip interface brief
+- show ip ospf neighbor
+- show ip route
+- show ip route ospf
+- show ip protocols
+Expected:
+- R1 and R2 form an OSPF neighbor adjacency over 10.0.0.0/30.
+- OSPF-learned routes appear with route code O.
+- R1 learns 192.168.2.0/24; R2 learns 192.168.1.0/24.
+
+From PC1 Command Prompt:
+- ping 192.168.1.1
+- ping 10.0.0.2
+- ping 192.168.2.10
+
+If the first ping times out, repeat it after ARP and OSPF convergence.

@@ -1,0 +1,7 @@
+Device,Interface,IPv4,Mask,Gateway
+R1,GigabitEthernet0/0,192.168.1.1,255.255.255.0,—
+R1,GigabitEthernet0/1,10.0.0.1,255.255.255.252,—
+R2,GigabitEthernet0/1,10.0.0.2,255.255.255.252,—
+R2,GigabitEthernet0/0,192.168.2.1,255.255.255.0,—
+PC1,FastEthernet0,192.168.1.10,255.255.255.0,192.168.1.1
+PC2,FastEthernet0,192.168.2.10,255.255.255.0,192.168.2.1

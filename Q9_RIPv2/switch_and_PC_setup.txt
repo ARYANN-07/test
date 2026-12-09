@@ -1,0 +1,9 @@
+SW1 and SW2:
+- Use 2960-24TT.
+- Router LAN interface to switch GigabitEthernet0/1.
+- PC FastEthernet0 to switch FastEthernet0/1.
+- Use Copper Straight-Through cables. Default access VLAN is sufficient.
+
+PC1: IP 192.168.1.10 /24, gateway 192.168.1.1
+PC2: IP 192.168.2.10 /24, gateway 192.168.2.1
+Set these in each PC > Desktop > IP Configuration.

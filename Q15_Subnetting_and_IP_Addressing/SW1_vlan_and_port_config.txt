@@ -1,0 +1,54 @@
+enable
+configure terminal
+hostname SW1
+!
+vlan 10
+ name DEPT_A
+vlan 20
+ name DEPT_B
+vlan 30
+ name DEPT_C
+vlan 40
+ name DEPT_D
+!
+interface FastEthernet0/1
+ description PC1-VLAN10
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+ no shutdown
+!
+interface FastEthernet0/2
+ description PC2-VLAN20
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+ no shutdown
+!
+interface FastEthernet0/3
+ description PC3-VLAN30
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+ no shutdown
+!
+interface FastEthernet0/4
+ description PC4-VLAN40
+ switchport mode access
+ switchport access vlan 40
+ spanning-tree portfast
+ no shutdown
+!
+interface GigabitEthernet0/1
+ description DOT1Q-TRUNK-TO-R1-Gi0/0
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40
+ no shutdown
+!
+interface vlan 10
+ ip address 192.168.100.2 255.255.255.192
+ no shutdown
+!
+ip default-gateway 192.168.100.1
+end
+write memory

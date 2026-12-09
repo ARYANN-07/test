@@ -1,0 +1,15 @@
+On both routers:
+- show ip interface brief
+- show ip protocols
+- show ip route
+- show ip route rip
+Expected:
+- RIP version 2 is enabled.
+- Automatic summarization is disabled.
+- R1 learns 192.168.2.0/24 with route code R.
+- R2 learns 192.168.1.0/24 with route code R.
+
+From PC1 Command Prompt:
+- ping 192.168.1.1
+- ping 10.0.0.2
+- ping 192.168.2.10

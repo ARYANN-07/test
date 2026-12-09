@@ -1,0 +1,12 @@
+SW1 and SW2:
+- Use 2960-24TT.
+- Connect router LAN interface to switch GigabitEthernet0/1.
+- Connect PC FastEthernet0 to switch FastEthernet0/1.
+- Default switch access ports are VLAN 1; no additional switch configuration is required for this simple lab.
+- Use Copper Straight-Through cables.
+
+PC1 Desktop > IP Configuration:
+- IP 192.168.1.10, Mask 255.255.255.0, Gateway 192.168.1.1
+
+PC2 Desktop > IP Configuration:
+- IP 192.168.2.10, Mask 255.255.255.0, Gateway 192.168.2.1

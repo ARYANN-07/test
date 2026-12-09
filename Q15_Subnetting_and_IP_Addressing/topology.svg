@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="600" viewBox="0 0 1150 600">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#586174}.node{fill:#f7f9fc;stroke:#334155;stroke-width:2}.router{fill:#eaf2ff}.switch{fill:#eef8f0}.host{fill:#fff7e8}.wireless{fill:#f6efff}.detail{font-size:13px;fill:#475569}.label{font-size:13px;fill:#334155;font-weight:600}.edge{stroke:#64748b;stroke-width:3;fill:none}.edgewireless{stroke:#8b5cf6;stroke-width:2.5;stroke-dasharray:8 6;fill:none}</style>
+<text x="35" y="42" class="title">Q15 — Subnetting and IP addressing</text>
+<text x="35" y="70" class="sub">One /24 divided into four /26 subnets; router-on-a-stick provides inter-VLAN routing.</text>
+<line x1="230" y1="190" x2="560" y2="190" class="edge"/>
+<rect x="347.0" y="172.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="395.0" y="187.0" text-anchor="middle" class="label">Gi0/0–Gi0/1 trunk</text>
+<line x1="560" y1="190" x2="870" y2="90" class="edge"/>
+<rect x="667.0" y="122.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="715.0" y="137.0" text-anchor="middle" class="label">Fa0/1 access 10</text>
+<line x1="560" y1="190" x2="870" y2="210" class="edge"/>
+<rect x="667.0" y="182.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="715.0" y="197.0" text-anchor="middle" class="label">Fa0/2 access 20</text>
+<line x1="560" y1="190" x2="870" y2="340" class="edge"/>
+<rect x="667.0" y="247.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="715.0" y="262.0" text-anchor="middle" class="label">Fa0/3 access 30</text>
+<line x1="560" y1="190" x2="870" y2="470" class="edge"/>
+<rect x="667.0" y="312.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="715.0" y="327.0" text-anchor="middle" class="label">Fa0/4 access 40</text>
+<rect x="148" y="147" width="164" height="86" rx="12" class="node router"/>
+<text x="230" y="181" text-anchor="middle" style="font-size:17px;font-weight:700">R1</text>
+<text x="230" y="207" text-anchor="middle" class="detail">2911 • router-on-a-stick</text>
+<rect x="478" y="147" width="164" height="86" rx="12" class="node switch"/>
+<text x="560" y="181" text-anchor="middle" style="font-size:17px;font-weight:700">SW1</text>
+<text x="560" y="207" text-anchor="middle" class="detail">2960-24TT • VLANs 10/20/30/40</text>
+<rect x="788" y="47" width="164" height="86" rx="12" class="node host"/>
+<text x="870" y="81" text-anchor="middle" style="font-size:17px;font-weight:700">PC1 / VLAN10</text>
+<text x="870" y="107" text-anchor="middle" class="detail">192.168.100.10/26</text>
+<rect x="788" y="167" width="164" height="86" rx="12" class="node host"/>
+<text x="870" y="201" text-anchor="middle" style="font-size:17px;font-weight:700">PC2 / VLAN20</text>
+<text x="870" y="227" text-anchor="middle" class="detail">192.168.100.70/26</text>
+<rect x="788" y="297" width="164" height="86" rx="12" class="node host"/>
+<text x="870" y="331" text-anchor="middle" style="font-size:17px;font-weight:700">PC3 / VLAN30</text>
+<text x="870" y="357" text-anchor="middle" class="detail">192.168.100.130/26</text>
+<rect x="788" y="427" width="164" height="86" rx="12" class="node host"/>
+<text x="870" y="461" text-anchor="middle" style="font-size:17px;font-weight:700">PC4 / VLAN40</text>
+<text x="870" y="487" text-anchor="middle" class="detail">192.168.100.200/26</text>
+<text x="35" y="580" class="sub">Solid line = Ethernet cable; dashed line = Wi-Fi association.</text>
+</svg>

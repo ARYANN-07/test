@@ -1,0 +1,18 @@
+SERVER-PT — connect FastEthernet0 to SW1 FastEthernet0/4.
+Desktop > IP Configuration:
+- IPv4: 192.168.10.53
+- Mask: 255.255.255.0
+- Gateway: 192.168.10.1
+- DNS: 192.168.10.53
+
+Services > DNS:
+- Turn DNS service On.
+- Add A record: portal.cnlab.local -> 192.168.10.53
+
+Services > HTTP:
+- Turn HTTP On.
+
+From a client, test:
+- ping 192.168.10.53
+- nslookup portal.cnlab.local
+- Open Web Browser and browse to http://portal.cnlab.local

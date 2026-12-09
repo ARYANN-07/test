@@ -1,0 +1,17 @@
+On SW1:
+- show vlan brief
+- show interfaces trunk
+- show ip interface brief
+
+On R1:
+- show ip interface brief
+- show ip route
+Expected connected routes include all four /26 networks.
+
+From PC1:
+- ping 192.168.100.1
+- ping 192.168.100.70
+- ping 192.168.100.130
+- ping 192.168.100.200
+
+The PC1-to-PC2/PC3/PC4 tests verify that the router-on-a-stick configuration routes between the distinct subnets. Also test the subnet boundaries using the subnet table: network and broadcast addresses are not assigned to hosts.

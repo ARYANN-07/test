@@ -1,0 +1,5 @@
+For each PC: open Desktop > IP Configuration and set:
+- PC1: IP 192.168.100.10, Mask 255.255.255.192, Gateway 192.168.100.1
+- PC2: IP 192.168.100.70, Mask 255.255.255.192, Gateway 192.168.100.65
+- PC3: IP 192.168.100.130, Mask 255.255.255.192, Gateway 192.168.100.129
+- PC4: IP 192.168.100.200, Mask 255.255.255.192, Gateway 192.168.100.193

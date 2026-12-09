@@ -1,0 +1,9 @@
+Device,Interface/Switch Port,IPv4,Subnet Mask,Default Gateway,Connection
+R1,GigabitEthernet0/0,192.168.10.1,255.255.255.0,—,Copper straight-through to SW1 Gi0/1
+SW1,VLAN 10 SVI,192.168.10.2,255.255.255.0,192.168.10.1,Management
+AP1,Port 0 / management,192.168.10.3,255.255.255.0,192.168.10.1,SW1 Fa0/3
+PC1,FastEthernet0,192.168.10.11,255.255.255.0,192.168.10.1,SW1 Fa0/1
+PC2,FastEthernet0,192.168.10.12,255.255.255.0,192.168.10.1,SW1 Fa0/2
+Laptop1,Wireless0,192.168.10.13,255.255.255.0,192.168.10.1,Wi-Fi SSID CN-LAB
+Laptop2,Wireless0,192.168.10.14,255.255.255.0,192.168.10.1,Wi-Fi SSID CN-LAB
+Server0,FastEthernet0,192.168.10.53,255.255.255.0,192.168.10.1,SW1 Fa0/4

@@ -1,0 +1,17 @@
+ACCESS POINT (AccessPoint-PT) — configure through the Config/GUI tab:
+- Device name: AP1
+- SSID / Network Name: CN-LAB
+- Band: 2.4 GHz
+- Channel: 6
+- Security: WPA2-PSK (or WPA2 Personal, depending on Packet Tracer version)
+- Passphrase: CNLab@2026
+- AP management IPv4: 192.168.10.3
+- Subnet mask: 255.255.255.0
+- Default gateway: 192.168.10.1
+
+Connect AP1 Ethernet Port0 to SW1 FastEthernet0/3 using Copper Straight-Through.
+On each Laptop-PT:
+1. Open Desktop > PC Wireless (or Config > Wireless0).
+2. Join SSID CN-LAB and enter the WPA2 key above.
+3. Set the static IPv4 address from the IP plan.
+Laptop-PT usually includes a wireless interface. If using a desktop PC instead, power it off in Physical view and install a compatible wireless NIC first.

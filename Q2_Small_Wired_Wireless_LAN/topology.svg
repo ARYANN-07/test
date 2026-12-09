@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#586174}.node{fill:#f7f9fc;stroke:#334155;stroke-width:2}.router{fill:#eaf2ff}.switch{fill:#eef8f0}.host{fill:#fff7e8}.wireless{fill:#f6efff}.detail{font-size:13px;fill:#475569}.label{font-size:13px;fill:#334155;font-weight:600}.edge{stroke:#64748b;stroke-width:3;fill:none}.edgewireless{stroke:#8b5cf6;stroke-width:2.5;stroke-dasharray:8 6;fill:none}</style>
+<text x="35" y="42" class="title">Q2 — Small wired and wireless LAN</text>
+<text x="35" y="70" class="sub">Four client devices, one access point, one server, one router and one switch.</text>
+<line x1="170" y1="250" x2="430" y2="250" class="edge"/>
+<rect x="252.0" y="232.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="300.0" y="247.0" text-anchor="middle" class="label">Gi0/0–Gi0/1</text>
+<line x1="430" y1="250" x2="720" y2="100" class="edge"/>
+<rect x="527.0" y="157.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="575.0" y="172.0" text-anchor="middle" class="label">Fa0/1</text>
+<line x1="430" y1="250" x2="720" y2="230" class="edge"/>
+<rect x="527.0" y="222.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="575.0" y="237.0" text-anchor="middle" class="label">Fa0/2</text>
+<line x1="430" y1="250" x2="720" y2="390" class="edgewireless"/>
+<rect x="527.0" y="302.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="575.0" y="317.0" text-anchor="middle" class="label">Fa0/3</text>
+<line x1="430" y1="250" x2="970" y2="250" class="edge"/>
+<rect x="652.0" y="232.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="700.0" y="247.0" text-anchor="middle" class="label">Fa0/4</text>
+<line x1="720" y1="390" x2="970" y2="420" class="edgewireless"/>
+<rect x="797.0" y="387.0" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="845.0" y="402.0" text-anchor="middle" class="label">Wi-Fi</text>
+<line x1="720" y1="390" x2="970" y2="535" class="edgewireless"/>
+<rect x="797.0" y="444.5" width="96" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="845.0" y="459.5" text-anchor="middle" class="label">Wi-Fi</text>
+<rect x="88" y="207" width="164" height="86" rx="12" class="node router"/>
+<text x="170" y="241" text-anchor="middle" style="font-size:17px;font-weight:700">R1</text>
+<text x="170" y="267" text-anchor="middle" class="detail">2911 • 192.168.10.1</text>
+<rect x="348" y="207" width="164" height="86" rx="12" class="node switch"/>
+<text x="430" y="241" text-anchor="middle" style="font-size:17px;font-weight:700">SW1</text>
+<text x="430" y="267" text-anchor="middle" class="detail">2960-24TT • VLAN 10</text>
+<rect x="638" y="57" width="164" height="86" rx="12" class="node host"/>
+<text x="720" y="91" text-anchor="middle" style="font-size:17px;font-weight:700">PC1</text>
+<text x="720" y="117" text-anchor="middle" class="detail">192.168.10.11 wired</text>
+<rect x="638" y="187" width="164" height="86" rx="12" class="node host"/>
+<text x="720" y="221" text-anchor="middle" style="font-size:17px;font-weight:700">PC2</text>
+<text x="720" y="247" text-anchor="middle" class="detail">192.168.10.12 wired</text>
+<rect x="638" y="347" width="164" height="86" rx="12" class="node wireless"/>
+<text x="720" y="381" text-anchor="middle" style="font-size:17px;font-weight:700">AP1</text>
+<text x="720" y="407" text-anchor="middle" class="detail">SSID CN-LAB • WPA2</text>
+<rect x="888" y="207" width="164" height="86" rx="12" class="node host"/>
+<text x="970" y="241" text-anchor="middle" style="font-size:17px;font-weight:700">DNS/WEB</text>
+<text x="970" y="267" text-anchor="middle" class="detail">192.168.10.53</text>
+<rect x="888" y="377" width="164" height="86" rx="12" class="node wireless"/>
+<text x="970" y="411" text-anchor="middle" style="font-size:17px;font-weight:700">Laptop1</text>
+<text x="970" y="437" text-anchor="middle" class="detail">192.168.10.13 Wi-Fi</text>
+<rect x="888" y="492" width="164" height="86" rx="12" class="node wireless"/>
+<text x="970" y="526" text-anchor="middle" style="font-size:17px;font-weight:700">Laptop2</text>
+<text x="970" y="552" text-anchor="middle" class="detail">192.168.10.14 Wi-Fi</text>
+<text x="35" y="630" class="sub">Solid line = Ethernet cable; dashed line = Wi-Fi association.</text>
+</svg>
